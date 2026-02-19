@@ -1,0 +1,83 @@
+{
+  "pdf_dir": "data/pdfs",
+  "persist_dir": "data/chroma",
+  "collection": "macro_reports",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "total_pdfs_found": 7,
+  "ingested": 7,
+  "skipped": 0,
+  "failed": 0,
+  "details": [
+    {
+      "pdf_path": "D:\\Assignments\\GenAICodingExercise\\stock-research-assistant\\data\\pdfs\\bii-global-outlook-2025-en-ca.pdf",
+      "source_file": "bii-global-outlook-2025-en-ca.pdf",
+      "doc_id": "d8f8215e20025f65",
+      "status": "ingested",
+      "num_pages_total": 20,
+      "num_pages_kept": 20,
+      "num_chunks": 19,
+      "message": "ok in 2.40s"
+    },
+    {
+      "pdf_path": "D:\\Assignments\\GenAICodingExercise\\stock-research-assistant\\data\\pdfs\\Eye on the Market.pdf",
+      "source_file": "Eye on the Market.pdf",
+      "doc_id": "285d36f03b5b76ed",
+      "status": "ingested",
+      "num_pages_total": 40,
+      "num_pages_kept": 40,
+      "num_chunks": 38,
+      "message": "ok in 4.26s"
+    },
+    {
+      "pdf_path": "D:\\Assignments\\GenAICodingExercise\\stock-research-assistant\\data\\pdfs\\Finding the Right Balance in Uncertain Times.pdf",
+      "source_file": "Finding the Right Balance in Uncertain Times.pdf",
+      "doc_id": "a4656e1be9d55d24",
+      "status": "ingested",
+      "num_pages_total": 24,
+      "num_pages_kept": 23,
+      "num_chunks": 21,
+      "message": "ok in 2.41s"
+    },
+    {
+      "pdf_path": "D:\\Assignments\\GenAICodingExercise\\stock-research-assistant\\data\\pdfs\\Global-Equity-Strategy-01152024.pdf",
+      "source_file": "Global-Equity-Strategy-01152024.pdf",
+      "doc_id": "569ef53bba0e820a",
+      "status": "ingested",
+      "num_pages_total": 15,
+      "num_pages_kept": 15,
+      "num_chunks": 15,
+      "message": "ok in 1.70s"
+    },
+    {
+      "pdf_path": "D:\\Assignments\\GenAICodingExercise\\stock-research-assistant\\data\\pdfs\\GoldenSachs2025Outlook.pdf",
+      "source_file": "GoldenSachs2025Outlook.pdf",
+      "doc_id": "3f83978ade7e0823",
+      "status": "ingested",
+      "num_pages_total": 21,
+      "num_pages_kept": 21,
+      "num_chunks": 15,
+      "message": "ok in 1.72s"
+    },
+    {
+      "pdf_path": "D:\\Assignments\\GenAICodingExercise\\stock-research-assistant\\data\\pdfs\\OECD Economic Outlook, Volume 2025 Issue 2 (EN).pdf",
+      "source_file": "OECD Economic Outlook, Volume 2025 Issue 2 (EN).pdf",
+      "doc_id": "77f12608a7938253",
+      "status": "ingested",
+      "num_pages_total": 40,
+      "num_pages_kept": 38,
+      "num_chunks": 34,
+      "message": "ok in 3.58s"
+    },
+    {
+      "pdf_path": "D:\\Assignments\\GenAICodingExercise\\stock-research-assistant\\data\\pdfs\\WORLD ECONOMIC OUTLOOK.pdf",
+      "source_file": "WORLD ECONOMIC OUTLOOK.pdf",
+      "doc_id": "e3482f7c79a60f57",
+      "status": "ingested",
+      "num_pages_total": 40,
+      "num_pages_kept": 39,
+      "num_chunks": 36,
+      "message": "ok in 3.78s"
+    }
+  ],
+  "report_path": "data/processed/ingest_report.json"
+}
